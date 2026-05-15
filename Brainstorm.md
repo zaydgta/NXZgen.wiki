@@ -3,4 +3,4 @@ Z line is centered towards more of a techno/cyber theme
 X line is
 N line is
 
-(https://github.com/zaydgta/NXZgen/blob/main/NXZgen%20Logo.png)
+![Logo](https://github.com/zaydgta/NXZgen/blob/main/NXZgen%20Logo.png)
